@@ -1,0 +1,277 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenCode//Medication Schedule//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Лечение 07.12.2026–06.03.2027
+X-WR-CALDESC:Расписание приёма медикаментов\, 
+ визиты к врачам
+BEGIN:VEVENT
+UID:med-morning-1-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Утренние препараты
+DESCRIPTION:☐ Цинк — 1 таблетка\n☐ Железо — 1 т
+ аблетка\n☐ Долфин — промывание носа\n☐ Д
+ езринит — спрей\n☐ Витамин D — 1 доза\n☐ О
+ фломил — нанести на ногти\n\nПри необходи
+ мости: Фукорцин/хлоргексидин — обработа
+ ть очаги.
+DTSTART:20261207T080000
+DTEND:20261207T081500
+RRULE:FREQ=DAILY;COUNT=28
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Утренние препараты
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:med-morning-2-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Утренние препараты
+DESCRIPTION:☐ Цинк — 1 таблетка\n☐ Железо — 1 т
+ аблетка\n☐ Долфин — промывание носа\n☐ Д
+ езринит — спрей\n☐ Витамин D — 1 доза\n\nПр
+ и необходимости: Фукорцин/хлоргексидин 
+ — обработать очаги.
+DTSTART:20270104T080000
+DTEND:20270104T081500
+RRULE:FREQ=DAILY;COUNT=3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Утренние препараты
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:med-morning-3-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Утренние препараты
+DESCRIPTION:☐ Цинк — 1 таблетка\n☐ Железо — 1 т
+ аблетка\n☐ Дезринит — спрей\n\nПри необхо
+ димости: Фукорцин/хлоргексидин — обрабо
+ тать очаги.
+DTSTART:20270107T080000
+DTEND:20270107T081500
+RRULE:FREQ=DAILY;COUNT=31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Утренние препараты
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:med-morning-4-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Утренние препараты
+DESCRIPTION:☐ Дезринит — спрей\n\nПри необходи
+ мости: Фукорцин/хлоргексидин — обработа
+ ть очаги.
+DTSTART:20270207T080000
+DTEND:20270207T081500
+RRULE:FREQ=DAILY;COUNT=28
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Утренние препараты
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:med-evening-1-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Вечерние препараты
+DESCRIPTION:☐ Витамин A — 8 капель\n☐ Железо — 1
+  таблетка\n☐ Долфин — промывание носа\n☐
+  Дезринит — спрей\n☐ Офломил — нанести н
+ а ногти\n☐ Шампунь — вымыть голову\n\nПри 
+ необходимости: Фукорцин/хлоргексидин — 
+ обработать очаги.
+DTSTART:20261207T200000
+DTEND:20261207T201500
+RRULE:FREQ=DAILY;COUNT=28
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Вечерние препараты
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:med-evening-2-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Вечерние препараты
+DESCRIPTION:☐ Витамин A — 8 капель\n☐ Железо — 1
+  таблетка\n☐ Долфин — промывание носа\n☐
+  Дезринит — спрей\n☐ Шампунь — вымыть го
+ лову\n\nПри необходимости: Фукорцин/хлорг
+ ексидин — обработать очаги.
+DTSTART:20270104T200000
+DTEND:20270104T201500
+RRULE:FREQ=DAILY;COUNT=3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Вечерние препараты
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:med-evening-3-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Вечерние препараты
+DESCRIPTION:☐ Железо — 1 таблетка\n☐ Дезринит 
+ — спрей\n☐ Шампунь — вымыть голову\n\nПри
+  необходимости: Фукорцин/хлоргексидин —
+  обработать очаги.
+DTSTART:20270107T200000
+DTEND:20270107T201500
+RRULE:FREQ=DAILY;COUNT=31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Вечерние препараты
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:med-evening-4-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Вечерние препараты
+DESCRIPTION:☐ Дезринит — спрей\n\nПри необходи
+ мости: Фукорцин/хлоргексидин — обработа
+ ть очаги.
+DTSTART:20270207T200000
+DTEND:20270207T201500
+RRULE:FREQ=DAILY;COUNT=28
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Вечерние препараты
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fluconazole-20261207@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Флюкостат — 1 капсула
+DESCRIPTION:Приём 1 из 4. 2 раза в неделю\, 2 недел
+ и.\nДни приёма (пн и чт) — ориентировочные
+ \, уточнить у врача.
+DTSTART:20261207T080000
+DTEND:20261207T081500
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Флюкостат — 1 капсула
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fluconazole-20261210@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Флюкостат — 1 капсула
+DESCRIPTION:Приём 2 из 4. 2 раза в неделю\, 2 недел
+ и.\nДни приёма (пн и чт) — ориентировочные
+ \, уточнить у врача.
+DTSTART:20261210T080000
+DTEND:20261210T081500
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Флюкостат — 1 капсула
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fluconazole-20261214@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Флюкостат — 1 капсула
+DESCRIPTION:Приём 3 из 4. 2 раза в неделю\, 2 недел
+ и.\nДни приёма (пн и чт) — ориентировочные
+ \, уточнить у врача.
+DTSTART:20261214T080000
+DTEND:20261214T081500
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Флюкостат — 1 капсула
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fluconazole-20261217@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:Флюкостат — 1 капсула
+DESCRIPTION:Приём 4 из 4. 2 раза в неделю\, 2 недел
+ и.\nДни приёма (пн и чт) — ориентировочные
+ \, уточнить у врача.
+DTSTART:20261217T080000
+DTEND:20261217T081500
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Флюкостат — 1 капсула
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:doctor-therapist-20261224@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:К терапевту
+DESCRIPTION:Время уточнить.\nВзять результаты 
+ анализов и список принимаемых препарато
+ в.
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра визит к терапевту
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня визит к терапевту
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:doctor-ent-20270225@opencode.local
+DTSTAMP:20261207T103437Z
+SUMMARY:К ЛОРу
+DESCRIPTION:Время уточнить.\nВзять результаты 
+ обследований и список принимаемых препа
+ ратов.
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра визит к ЛОРу
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня визит к ЛОРу
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
