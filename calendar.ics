@@ -1,21 +1,107 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//OpenCode//Medication Schedule//RU
+PRODID:-//OpenCode//Medication Schedule Detailed//RU
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Лечение 07.12.2026–06.03.2027
-X-WR-CALDESC:Расписание приёма медикаментов\, 
- визиты к врачам
+X-WR-CALNAME:Лечение — подробное расписание 07.
+ 12.2026–06.03.2027
+X-WR-CALDESC:Каждое лекарство отдельным напом
+ инанием
 BEGIN:VEVENT
-UID:med-morning-1-20261207@opencode.local
-DTSTAMP:20261207T103437Z
-SUMMARY:Утренние препараты
-DESCRIPTION:☐ Цинк — 1 таблетка\n☐ Железо — 1 т
- аблетка\n☐ Долфин — промывание носа\n☐ Д
- езринит — спрей\n☐ Витамин D — 1 доза\n☐ О
- фломил — нанести на ногти\n\nПри необходи
- мости: Фукорцин/хлоргексидин — обработа
- ть очаги.
+UID:zinc-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Цинк — 1 таблетка
+DESCRIPTION:1 раз в день\, утром.\nКурс: 07.12.2026–06.0
+ 2.2027 (2 месяца).
+DTSTART:20261207T080000
+DTEND:20261207T081500
+RRULE:FREQ=DAILY;COUNT=62
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Цинк — 1 таблетка
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iron-am-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Железо — 1 таблетка (утро)
+DESCRIPTION:2 раза в день: утро и вечер.\nКурс: 07.1
+ 2.2026–06.02.2027 (2 месяца).\nНе запивать чаем\, к
+ офе\, молоком\; лучше за 1 час до еды или че
+ рез 2 часа после.
+DTSTART:20261207T080000
+DTEND:20261207T081500
+RRULE:FREQ=DAILY;COUNT=62
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Железо — 1 таблетка (утро)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphin-am-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Долфин — промывание носа (утро)
+DESCRIPTION:2 раза в день: утро и вечер.\nКурс: 07.1
+ 2.2026–06.01.2027 (1 месяц).
+DTSTART:20261207T080000
+DTEND:20261207T081500
+RRULE:FREQ=DAILY;COUNT=31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Долфин — промывание носа (утро)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dezrinit-am-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Дезринит — спрей (утро)
+DESCRIPTION:2 раза в день: утро и вечер.\nКурс: 07.1
+ 2.2026–06.03.2027 (3 месяца).
+DTSTART:20261207T080000
+DTEND:20261207T081500
+RRULE:FREQ=DAILY;COUNT=90
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Дезринит — спрей (утро)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vitd-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Витамин D — 1 доза
+DESCRIPTION:1 раз в день\, утром.\nКурс: 07.12.2026–06.0
+ 1.2027 (1 месяц).\nДоза — по инструкции или по
+  назначению врача.
+DTSTART:20261207T080000
+DTEND:20261207T081500
+RRULE:FREQ=DAILY;COUNT=31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Витамин D — 1 доза
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oflomil-am-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Офломил — нанести на ногти (утро)
+DESCRIPTION:2 раза в день: утро и вечер.\nКурс: 07.1
+ 2.2026–03.01.2027 (4 недели).\nВ назначении указа
+ н как «офломикол».
 DTSTART:20261207T080000
 DTEND:20261207T081500
 RRULE:FREQ=DAILY;COUNT=28
@@ -23,148 +109,13 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Утренние препараты
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:med-morning-2-20261207@opencode.local
-DTSTAMP:20261207T103437Z
-SUMMARY:Утренние препараты
-DESCRIPTION:☐ Цинк — 1 таблетка\n☐ Железо — 1 т
- аблетка\n☐ Долфин — промывание носа\n☐ Д
- езринит — спрей\n☐ Витамин D — 1 доза\n\nПр
- и необходимости: Фукорцин/хлоргексидин 
- — обработать очаги.
-DTSTART:20270104T080000
-DTEND:20270104T081500
-RRULE:FREQ=DAILY;COUNT=3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Утренние препараты
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:med-morning-3-20261207@opencode.local
-DTSTAMP:20261207T103437Z
-SUMMARY:Утренние препараты
-DESCRIPTION:☐ Цинк — 1 таблетка\n☐ Железо — 1 т
- аблетка\n☐ Дезринит — спрей\n\nПри необхо
- димости: Фукорцин/хлоргексидин — обрабо
- тать очаги.
-DTSTART:20270107T080000
-DTEND:20270107T081500
-RRULE:FREQ=DAILY;COUNT=31
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Утренние препараты
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:med-morning-4-20261207@opencode.local
-DTSTAMP:20261207T103437Z
-SUMMARY:Утренние препараты
-DESCRIPTION:☐ Дезринит — спрей\n\nПри необходи
- мости: Фукорцин/хлоргексидин — обработа
- ть очаги.
-DTSTART:20270207T080000
-DTEND:20270207T081500
-RRULE:FREQ=DAILY;COUNT=28
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Утренние препараты
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:med-evening-1-20261207@opencode.local
-DTSTAMP:20261207T103437Z
-SUMMARY:Вечерние препараты
-DESCRIPTION:☐ Витамин A — 8 капель\n☐ Железо — 1
-  таблетка\n☐ Долфин — промывание носа\n☐
-  Дезринит — спрей\n☐ Офломил — нанести н
- а ногти\n☐ Шампунь — вымыть голову\n\nПри 
- необходимости: Фукорцин/хлоргексидин — 
- обработать очаги.
-DTSTART:20261207T200000
-DTEND:20261207T201500
-RRULE:FREQ=DAILY;COUNT=28
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Вечерние препараты
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:med-evening-2-20261207@opencode.local
-DTSTAMP:20261207T103437Z
-SUMMARY:Вечерние препараты
-DESCRIPTION:☐ Витамин A — 8 капель\n☐ Железо — 1
-  таблетка\n☐ Долфин — промывание носа\n☐
-  Дезринит — спрей\n☐ Шампунь — вымыть го
- лову\n\nПри необходимости: Фукорцин/хлорг
- ексидин — обработать очаги.
-DTSTART:20270104T200000
-DTEND:20270104T201500
-RRULE:FREQ=DAILY;COUNT=3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Вечерние препараты
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:med-evening-3-20261207@opencode.local
-DTSTAMP:20261207T103437Z
-SUMMARY:Вечерние препараты
-DESCRIPTION:☐ Железо — 1 таблетка\n☐ Дезринит 
- — спрей\n☐ Шампунь — вымыть голову\n\nПри
-  необходимости: Фукорцин/хлоргексидин —
-  обработать очаги.
-DTSTART:20270107T200000
-DTEND:20270107T201500
-RRULE:FREQ=DAILY;COUNT=31
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Вечерние препараты
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:med-evening-4-20261207@opencode.local
-DTSTAMP:20261207T103437Z
-SUMMARY:Вечерние препараты
-DESCRIPTION:☐ Дезринит — спрей\n\nПри необходи
- мости: Фукорцин/хлоргексидин — обработа
- ть очаги.
-DTSTART:20270207T200000
-DTEND:20270207T201500
-RRULE:FREQ=DAILY;COUNT=28
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Вечерние препараты
+DESCRIPTION:Офломил — нанести на ногти (утро)
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fluconazole-20261207@opencode.local
-DTSTAMP:20261207T103437Z
+DTSTAMP:20261207T180942Z
 SUMMARY:Флюкостат — 1 капсула
 DESCRIPTION:Приём 1 из 4. 2 раза в неделю\, 2 недел
  и.\nДни приёма (пн и чт) — ориентировочные
@@ -181,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fluconazole-20261210@opencode.local
-DTSTAMP:20261207T103437Z
+DTSTAMP:20261207T180942Z
 SUMMARY:Флюкостат — 1 капсула
 DESCRIPTION:Приём 2 из 4. 2 раза в неделю\, 2 недел
  и.\nДни приёма (пн и чт) — ориентировочные
@@ -198,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fluconazole-20261214@opencode.local
-DTSTAMP:20261207T103437Z
+DTSTAMP:20261207T180942Z
 SUMMARY:Флюкостат — 1 капсула
 DESCRIPTION:Приём 3 из 4. 2 раза в неделю\, 2 недел
  и.\nДни приёма (пн и чт) — ориентировочные
@@ -215,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fluconazole-20261217@opencode.local
-DTSTAMP:20261207T103437Z
+DTSTAMP:20261207T180942Z
 SUMMARY:Флюкостат — 1 капсула
 DESCRIPTION:Приём 4 из 4. 2 раза в неделю\, 2 недел
  и.\nДни приёма (пн и чт) — ориентировочные
@@ -231,8 +182,126 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:vita-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Витамин A — 8 капель
+DESCRIPTION:1 раз в день\, вечером.\nКурс: 07.12.2026–
+ 06.01.2027 (1 месяц).
+DTSTART:20261207T200000
+DTEND:20261207T201500
+RRULE:FREQ=DAILY;COUNT=31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Витамин A — 8 капель
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iron-pm-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Железо — 1 таблетка (вечер)
+DESCRIPTION:2 раза в день: утро и вечер.\nКурс: 07.1
+ 2.2026–06.02.2027 (2 месяца).\nНе запивать чаем\, к
+ офе\, молоком.
+DTSTART:20261207T200000
+DTEND:20261207T201500
+RRULE:FREQ=DAILY;COUNT=62
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Железо — 1 таблетка (вечер)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dolphin-pm-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Долфин — промывание носа (вечер)
+DESCRIPTION:2 раза в день: утро и вечер.\nКурс: 07.1
+ 2.2026–06.01.2027 (1 месяц).
+DTSTART:20261207T200000
+DTEND:20261207T201500
+RRULE:FREQ=DAILY;COUNT=31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Долфин — промывание носа (вечер)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dezrinit-pm-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Дезринит — спрей (вечер)
+DESCRIPTION:2 раза в день: утро и вечер.\nКурс: 07.1
+ 2.2026–06.03.2027 (3 месяца).
+DTSTART:20261207T200000
+DTEND:20261207T201500
+RRULE:FREQ=DAILY;COUNT=90
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Дезринит — спрей (вечер)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oflomil-pm-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Офломил — нанести на ногти (вечер)
+DESCRIPTION:2 раза в день: утро и вечер.\nКурс: 07.1
+ 2.2026–03.01.2027 (4 недели).\nВ назначении указа
+ н как «офломикол».
+DTSTART:20261207T200000
+DTEND:20261207T201500
+RRULE:FREQ=DAILY;COUNT=28
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Офломил — нанести на ногти (вечер)
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shampoo-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Шампунь — вымыть голову
+DESCRIPTION:Ежедневно.\nКурс: 07.12.2026–06.02.2027 (2 ме
+ сяца).
+DTSTART:20261207T210000
+DTEND:20261207T211500
+RRULE:FREQ=DAILY;COUNT=62
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Шампунь — вымыть голову
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fukortsin-20261207@opencode.local
+DTSTAMP:20261207T180942Z
+SUMMARY:Фукорцин/хлоргексидин — обработать 
+ очаги
+DESCRIPTION:По необходимости.\nНаносить на оча
+ ги воспаления: Фукорцин и/или хлоргексид
+ ин.
+DTSTART:20261207T213000
+DTEND:20261207T214500
+RRULE:FREQ=DAILY;COUNT=90
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:doctor-therapist-20261224@opencode.local
-DTSTAMP:20261207T103437Z
+DTSTAMP:20261207T180942Z
 SUMMARY:К терапевту
 DESCRIPTION:Время уточнить.\nВзять результаты 
  анализов и список принимаемых препарато
@@ -254,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doctor-ent-20270225@opencode.local
-DTSTAMP:20261207T103437Z
+DTSTAMP:20261207T180942Z
 SUMMARY:К ЛОРу
 DESCRIPTION:Время уточнить.\nВзять результаты 
  обследований и список принимаемых препа
